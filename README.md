@@ -1,6 +1,8 @@
 # Alcazar
 <<<<<<< HEAD
 
+--- THIS IS A TEST NO STREAMING WILL OCCUR, PLEASE WAIT UNTIL FURTHER UPDATES COME ---
+
 A native Android multi-source video streaming app. Kotlin, Jetpack Compose and AndroidX Media3
 ExoPlayer — no WebView, no embedded browser.
 
