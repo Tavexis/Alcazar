@@ -1,4 +1,5 @@
 # Alcazar
+<<<<<<< HEAD
 
 A native Android multi-source video streaming app. Kotlin, Jetpack Compose and AndroidX Media3
 ExoPlayer — no WebView, no embedded browser.
@@ -285,3 +286,6 @@ They need a running emulator/device.
 - Provider config is local only (no accounts or sync).
 - `Icons.Filled.ArrowBack` and the `Slider` float overload are deprecated in the current Compose
   version; they still work and only produce build warnings.
+=======
+A free media streaming service
+>>>>>>> 8f9daa984f4913e4426f8abb8cb682c1b968d5b5
