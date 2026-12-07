@@ -1,0 +1,20 @@
+*.iml
+.gradle/
+.gradle-home/
+.toolchain/
+.idea/
+.kotlin/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing material must never be committed
+keystore.properties
+*.jks
+*.keystore
+
+# APK output copies
+dist/*.apk
+*.log

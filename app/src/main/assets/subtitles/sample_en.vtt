@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Sample captions for the Alcazar demo player.
+
+00:00:04.000 --> 00:00:08.000
+Use the CC menu to switch subtitle tracks.
+
+00:00:08.000 --> 00:00:12.000
+Subtitle rendering is handled natively by Media3.
